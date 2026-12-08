@@ -1,0 +1,10 @@
+variable=1
+print(type(variable))
+variable=4.5
+print(type(variable))
+variable=False
+print(type(variable))
+variable='dsvcsvd'
+print(type(variable))
+variable=[3,4,5,5,6]
+print(type(variable))
